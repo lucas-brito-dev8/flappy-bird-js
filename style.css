@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0d1b2a;
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-family: Pixel;
+    font-size: 50px;
+    text-align: center;
+}
+
+@font-face {
+    font-family: 'Pixel';
+    src: url('../../dom/dom/fonts/Pixel.ttf')
+}
+
+[flappy] {
+        position: relative;
+        border: 5px solid dodgerblue;
+        width: 800px;
+        height: 500px;
+        margin: 20px auto;
+        background-color: deepskyblue;
+        overflow: hidden;
+}
+
+.bird {
+    position: absolute;
+    width: 60px;
+    left: calc(50% - 30px);
+}
+
+.pair-of-barriers {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.barrier {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.barrier .border {
+    height: 30px;
+    width: 130px;
+    background: linear-gradient(90deg, #639301, #A5EB2E);
+    border: 2px solid #000;
+}
+
+.barrier .body {
+    height: 150px;
+    width: 110px;
+    background: linear-gradient(90deg, #639301, #A5EB2E);
+    border-left: 2px solid #000;
+    border-right: 2px solid #000;
+}
+
+.progress {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-family: Pixel;
+    font-size: 70px;
+    z-index: 100;
+}
